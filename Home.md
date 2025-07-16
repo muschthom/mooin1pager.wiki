@@ -3,7 +3,8 @@ Das mooin1pager Kursformat ist eine Adaption des [mooin4 Kursformats](https://gi
 
 Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert ist, werden die h5p-Aktivitäten in einem iframe direkt auf der Seite angezeigt. 
 
-* Darstellung
+* [Darstellung](https://github.com/muschthom/mooin1pager/wiki#darstellung)
+* [Features](https://github.com/muschthom/mooin1pager/wiki#features)
 
 ## Darstellung
 ### Desktopansicht
@@ -15,4 +16,4 @@ Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert i
 ### Mobile-Ansicht
 <img width="285" height="615" alt="mooin1pager-mobile" src="https://github.com/user-attachments/assets/28a5ac50-bde4-4d86-8283-329c2d3a56d5" />
 
-
+## Features
