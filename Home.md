@@ -22,6 +22,7 @@ Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert i
 ### Anzeigen und Ausblenden von Mooin-Features
 <img width="823" height="521" alt="mooin-features" src="https://github.com/user-attachments/assets/2a378143-fade-454a-b147-c066595fa916" />
 Abbildung: mooin1pager-Elemente (umrahmt), die konfiguriert werden können: 
+
 * Willkommen-Nachricht (1), 
 * Kursindex (2), 
 * News-Bereich (3), 
