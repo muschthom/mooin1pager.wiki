@@ -17,3 +17,8 @@ Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert i
 <img width="285" height="615" alt="mooin1pager-mobile" src="https://github.com/user-attachments/assets/28a5ac50-bde4-4d86-8283-329c2d3a56d5" />
 
 ## Features
+### [Systemweite Farbschemata für das Kursformat verwenden (vgl. mooin4)](https://github.com/ild-thl/moodle-format_mooin/wiki/mooin_405-Features#systemweite-farbschemata-f%C3%BCr-das-kursformat-verwenden)
+
+### Anzeigen und Ausblenden von Mooin-Features
+<img width="823" height="521" alt="mooin-features" src="https://github.com/user-attachments/assets/2a378143-fade-454a-b147-c066595fa916" />
+_Abbildung: mooin1pager-Elemente (umrahmt), die konfiguriert werden können: "Willkommen"-Nachricht (1), Kursindex (2), News-Bereich (3), Progressbar (4), Badges (5)- und Zertifikatekachel (6), im Community-Bereich die Letzter-Beitrag-Kachel (7) und Teilnehmenden-Kachel (8)_
