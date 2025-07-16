@@ -17,7 +17,6 @@ Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert i
 <img width="285" height="615" alt="mooin1pager-mobile" src="https://github.com/user-attachments/assets/28a5ac50-bde4-4d86-8283-329c2d3a56d5" />
 
 ## Features
-### [Systemweite Farbschemata für das Kursformat verwenden (vgl. mooin4)](https://github.com/ild-thl/moodle-format_mooin/wiki/mooin_405-Features#systemweite-farbschemata-f%C3%BCr-das-kursformat-verwenden)
 
 ### Anzeigen und Ausblenden von Mooin-Features
 <img width="823" height="521" alt="mooin-features" src="https://github.com/user-attachments/assets/2a378143-fade-454a-b147-c066595fa916" />
@@ -32,3 +31,7 @@ Abbildung: mooin1pager-Elemente (umrahmt), die konfiguriert werden können:
 
 In den Kurseinstellungen können alle Elemente bereitgestellt oder ausgeblendet werden: 
 <img width="434" height="339" alt="settings" src="https://github.com/user-attachments/assets/6c77d492-4e96-4104-91b1-e03959267bcd" />
+
+### [Systemweite Farbschemata für das Kursformat verwenden (siehe mooin4)](https://github.com/ild-thl/moodle-format_mooin/wiki/mooin_405-Features#systemweite-farbschemata-f%C3%BCr-das-kursformat-verwenden)
+
+### [Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite](https://github.com/ild-thl/moodle-format_mooin/wiki/mooin_405-Features#rollenbedingte-sichtbarkeit-der-teilnehmenden-liste-auf-der-kursstartseite)
