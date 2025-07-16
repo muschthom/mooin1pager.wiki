@@ -21,7 +21,7 @@ Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert i
 
 ### Anzeigen und Ausblenden von Mooin-Features
 <img width="823" height="521" alt="mooin-features" src="https://github.com/user-attachments/assets/2a378143-fade-454a-b147-c066595fa916" />
-_Abbildung: mooin1pager-Elemente (umrahmt), die konfiguriert werden können: Willkommen-Nachricht (1), Kursindex (2), News-Bereich (3), Progressbar (4), Badges (5)- und Zertifikatekachel (6), im Community-Bereich die Letzter-Beitrag-Kachel (7) und Teilnehmenden-Kachel (8)_
+    *Abbildung: mooin1pager-Elemente (umrahmt), die konfiguriert werden können: Willkommen-Nachricht (1), Kursindex (2), News-Bereich (3), Progressbar (4), Badges (5)- und Zertifikatekachel (6), im Community-Bereich die Letzter-Beitrag-Kachel (7) und Teilnehmenden-Kachel (8)*
 
 In den Kurseinstellungen können alle Elemente bereitgestellt oder ausgeblendet werden: 
 <img width="434" height="339" alt="settings" src="https://github.com/user-attachments/assets/6c77d492-4e96-4104-91b1-e03959267bcd" />
