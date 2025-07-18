@@ -5,7 +5,7 @@ Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert i
 
 * [Darstellung](https://github.com/muschthom/mooin1pager/wiki#darstellung)
 * [Features](https://github.com/muschthom/mooin1pager/wiki#features)
-
+* [Abweichungen zum mooin4-Format](https://github.com/muschthom/mooin1pager/wiki#abweichungen-zum-mooin4-format)
 ## Darstellung
 ### Desktopansicht
 <img width="1029" height="653" alt="mooin1pager-desktop" src="https://github.com/user-attachments/assets/f13fc354-6426-431c-a408-559f586487c2" />
