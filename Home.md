@@ -35,3 +35,7 @@ In den Kurseinstellungen können alle Elemente bereitgestellt oder ausgeblendet 
 ### [Systemweite Farbschemata für das Kursformat verwenden (siehe mooin4)](https://github.com/ild-thl/moodle-format_mooin/wiki/mooin_405-Features#systemweite-farbschemata-f%C3%BCr-das-kursformat-verwenden)
 
 ### [Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite](https://github.com/ild-thl/moodle-format_mooin/wiki/mooin_405-Features#rollenbedingte-sichtbarkeit-der-teilnehmenden-liste-auf-der-kursstartseite)
+
+## Abweichungen zum mooin4 Format
+
+* es gibt derzeit keine Popup-Fenster, die den Kursfortschritt dokumentieren
