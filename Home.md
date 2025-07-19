@@ -40,3 +40,8 @@ In den Kurseinstellungen können alle Elemente bereitgestellt oder ausgeblendet 
 
 * es gibt derzeit keine Popup-Fenster, die den Kursfortschritt dokumentieren
 * Kursindex-Inhaltsverzeichnis (Burgermenü) von Default-Moodle übernommen
+
+## Hinweise beim Wechsel vom Themen- zum mooin1pager-Format
+
+Das mooin1pager-Format besitzt ebenso wie das mooin4-Format eine unsichtbare Section 0, hier können Elemente angelegt werden, die für TeilnehmerInnen nicht sichtbar sein sollen. Daher werden Elemente, die in der obersten Lektion im Themenformat angelegt werden, im mooin1pager-Format nicht angezeigt. 
+Um die Elemente sichtbar zu machen, müssen sie manuell zunächst im Themenformat in die darunterliegende Section verschoben werden (oder es muss zunächst eine neue Section angelegt werden). Anschließend kann das Format gewechselt werden und die Elemente werden korrekt dargestellt. 
