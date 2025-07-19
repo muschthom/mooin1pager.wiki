@@ -41,8 +41,12 @@ In den Kurseinstellungen können alle Elemente bereitgestellt oder ausgeblendet 
 
 ## Abweichungen zum mooin4 Format
 
-* es gibt derzeit keine Popup-Fenster, die den Kursfortschritt dokumentieren
-* Kursindex-Inhaltsverzeichnis (Burgermenü) von Default-Moodle übernommen
+* alle Kursinhalte werden auf einer Seite dargestellt, es gibt keine Section-Sub-Seiten wie im Themenformat
+* es gibt keinen "Seite als gelesen markieren"-Button, sämtlicher Fortschritt wird über Aktivitätsabschluss definiert
+* alle mit Aktivitätsabschluss markierten Aktivitäten werden zur Berechnung des Kursfortschritts berücksichtigt, auch manuell abgeschlossene Aktivitäten triggern den Fortschrittsbalken (sofern sichtbar gestellt) 
+* es gibt derzeit keine Popup-Fenster, die den Kursfortschritt dokumentieren (in mooin4 haben wir z.B. "Du hast alle Aktivitäten des Kurses bearbeitet" u.a.)
+* Gestaltung des Kursindex-Inhaltsverzeichnisses (Burgermenü) von Default-Moodle übernommen
+* da sich alle Bereiche auf einer Seite befinden und von dort erreichbar sind, gibt es im Kursindex (Burgermenü) keine zusätzlichen Links zur Badges-, Zertifikate-, Forenübersichts- und Teilnehmenden-Unterseite
 
 ## Hinweise beim Wechsel vom Themen- zum mooin1pager-Format
 
