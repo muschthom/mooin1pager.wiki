@@ -1,5 +1,7 @@
 # mooin1pager Kursformat
-Das mooin1pager Kursformat ist eine Adaption des [mooin4 Kursformats](https://github.com/ild-thl/moodle-format_mooin/wiki/Home/) mit Darstellung aller Kurselemente auf einer Seite, vergleichend dem Themenformat. Die verschiedenen mooin4-spezifischen Bereiche wie die Newsforum-Preview, Zertifikate- und Badges-Kachel und weitere finden sich an bewährter Stelle, das mooin4-Design wird aufgegriffen und ermöglicht so visuell dazu passende andere Kurskonzepte. 
+Das mooin1pager Kursformat ist eine Adaption des [mooin4 Kursformats](https://github.com/ild-thl/moodle-format_mooin/wiki/Home/) mit Darstellung aller Kurselemente auf einer Seite, vergleichend dem Themenformat. Die verschiedenen mooin4-spezifischen Bereiche wie die Newsforum-Preview, Zertifikate- und Badges-Kachel und weitere finden sich an bewährter Stelle, das mooin4-Design wird aufgegriffen und ermöglicht so visuell dazu passende andere Kurskonzepte.
+
+Zur korrekten Darstellung muss das [Theme mooin4x](https://github.com/ild-thl/moodle-theme_mooin/tree/mooin_405) installiert und in den Kurssettings genutzt werden.  
 
 Sofern das [mod-hvp-Plugin](https://github.com/h5p/moodle-mod_hvp) installiert ist, werden die h5p-Aktivitäten in einem iframe direkt auf der Seite angezeigt. 
 
