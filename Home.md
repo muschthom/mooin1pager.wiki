@@ -39,3 +39,4 @@ In den Kurseinstellungen können alle Elemente bereitgestellt oder ausgeblendet 
 ## Abweichungen zum mooin4 Format
 
 * es gibt derzeit keine Popup-Fenster, die den Kursfortschritt dokumentieren
+* Kursindex-Inhaltsverzeichnis (Burgermenü) von Default-Moodle übernommen
